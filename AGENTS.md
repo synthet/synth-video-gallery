@@ -50,7 +50,7 @@ If **`cli-review`** fails, build the sibling orchestrator: `cd ../subagent-orche
 | Project | Role |
 |---------|------|
 | **video-gallery** (this) | Standalone Electron video library (SQLite, local scan/ingest) |
-| **image-scoring-ui** | Shared design tokens (`@synthet/image-scoring-design`) — sibling `../image-scoring-ui` |
+| **image-scoring-ui** | Shared design tokens (`@synthet/synth-photo-design`) — sibling `../image-scoring-ui` |
 | **image-scoring-gallery** | Reference for agent infra layout — sibling `../image-scoring-gallery` |
 | **subagent-orchestrator** | External CLI review MCP — sibling `../subagent-orchestrator` |
 

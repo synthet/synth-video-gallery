@@ -32,7 +32,7 @@ App.tsx → AppContent.tsx
 
 | File | Role |
 |------|------|
-| `src/styles/tokens.css` | `@synthet/image-scoring-design/tokens.css` |
+| `src/styles/tokens.css` | `@synthet/synth-photo-design/tokens.css` |
 | `src/styles/tokens.local.css` | Layout width, spacing, `--card-bg`, focus ring |
 | `src/styles/layout.css` | Shell: `.app-container`, `.sidebar`, `.top-bar` |
 | `src/index.css` | Reset, buttons, modals, terminal |
