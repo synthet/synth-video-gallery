@@ -24,7 +24,7 @@ alwaysApply: true
 
 ## Cross-repo
 
-- Shared design tokens: sibling **image-scoring-ui** (`@synthet/image-scoring-design`).
+- Shared design tokens: sibling **image-scoring-ui** (`@synthet/synth-photo-design`).
 - Agent infra reference: sibling **image-scoring-gallery**.
 - Scoring/backlog coordination: **image-scoring-backend** when explicitly in scope.
 

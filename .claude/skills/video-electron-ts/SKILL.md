@@ -41,5 +41,5 @@ Never add `sqlite3` or `fs` usage in the renderer.
 
 ## Cross-repo
 
-- Design tokens: `@synthet/image-scoring-design` from sibling **image-scoring-ui**
+- Design tokens: `@synthet/synth-photo-design` from sibling **image-scoring-ui**
 - For shared backlog/process: **image-scoring-gallery** docs and **image-scoring-backend** when coordinating scoring work
