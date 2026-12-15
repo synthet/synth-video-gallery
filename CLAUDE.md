@@ -7,7 +7,7 @@ Standalone Electron desktop app for browsing and managing a local video library 
 | Project | Repository / path | Role |
 |---------|-------------------|------|
 | **video-gallery** (this) | `synthet/video-gallery` (local clone) | Desktop UI, SQLite, scan/ingest |
-| **image-scoring-ui** | sibling `../image-scoring-ui` | Shared React design package |
+| **synth-photo-design** | sibling `../synth-photo-design` | Shared React design package |
 | **image-scoring-gallery** | sibling `../image-scoring-gallery` | Photo gallery; agent infra reference |
 | **image-scoring-backend** | [github.com/synthet/image-scoring-backend](https://github.com/synthet/image-scoring-backend) | Scoring stack; shared GitHub Project backlog when coordinating |
 
