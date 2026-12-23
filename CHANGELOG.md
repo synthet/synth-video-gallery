@@ -4,6 +4,11 @@ All notable changes to **Driftara Video** (`video-gallery`) are documented in th
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/), and this project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+- **App icon**: The window, installer and favicon now show a video frame with a play triangle instead of the D.
+
 ## [1.1.0] - 2026-07-21
 
 ### Added
