@@ -1,3 +1,5 @@
+<img src="assets/icon-256.png" width="96" height="96" alt="Synth Video Gallery icon">
+
 # Synth Video Gallery
 
 A standalone desktop gallery for a local video library: it scans a folder of videos into a SQLite catalogue and lets you browse them. Built with Electron, React and Vite, with a small Express server that the app and an optional MCP server talk to.
